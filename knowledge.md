@@ -1127,11 +1127,12 @@ cd XXX-folder
     git init
     # git config --global user.email "you@example.com"
     # git config --global user.name "Your Name"
-    git remote add origin https://github.com/Wang-Phil/test.git
+    git remote add origin https://github.com/LiuJiaji1999/Hygiene-master.git
     编辑项目文件
-    git add . (到源代码管理器下 进行 commit -> publish branch 默认main主分支，)
-    git commit -m "add"
-    git push origin https://github.com/Wang-Phil/test.git
+    git add . 
+    git commit -m "add" 
+    到源代码管理器下 进行 commit -> publish branch 默认main主分支，
+    # git push origin https://github.com/LiuJiaji1999/Hygiene-master.git
 git status --ignored #查看被忽略的文件
 ```
 
