@@ -61,7 +61,9 @@ https://www.bilibili.com/video/BV1bM411u7Ki/?spm_id_from=333.1387.favlist.conten
 3.3 《深入浅出人工智能》艾博士 马少平
 
 4  《Deep Reinforcement Learning》 # 强化学习入门，机器人研究必备
+    《EasyRL》蘑菇书
     https://deepreinforcementlearningbook.org
+    https://hrl.boyuai.com/chapter/intro
 
 5 特定书籍(根据研究方向选择对应书籍)
  CV: 《Digital Image Processing 4th Edition R》冈萨雷斯.pdf
