@@ -31,10 +31,10 @@
 # ----------------------------------
 
 # # YOLOVO-modal 1130
-import py7zr
-with py7zr.SevenZipFile("/Users/rl/Documents/PhD-student/Untitled_Folder/YOLOVOmodal-494882733.7z", mode='r', password='BixycBGvUfFvHs38hcKW0Jsx38b23a2f') as z:
-    z.extractall("/Users/rl/Documents/PhD-student/Untitled_Folder/")
-    print('YOLOVOmodal 解压成功')
+# import py7zr
+# with py7zr.SevenZipFile("/Users/rl/Documents/PhD-student/Untitled_Folder/YOLOVOmodal-494882733.7z", mode='r', password='BixycBGvUfFvHs38hcKW0Jsx38b23a2f') as z:
+#     z.extractall("/Users/rl/Documents/PhD-student/Untitled_Folder/")
+#     print('YOLOVOmodal 解压成功')
 
 
 # ----------------------------------
@@ -59,7 +59,7 @@ with py7zr.SevenZipFile("/Users/rl/Documents/PhD-student/Untitled_Folder/YOLOVOm
 #     z.extractall("/Users/rl/Documents/PhD-student/Untitled_Folder/")
 #     print('DEIM 解压成功')
 # # pycocoeval
-# import py7zr
-# with py7zr.SevenZipFile("/Users/rl/Documents/PhD-student/Untitled_Folder/pycocoeval-494882733.7z", mode='r', password='vz3wyu7CTV3r6YvySgfwoiQRd867372e') as z:
-#     z.extractall("/Users/rl/Documents/PhD-student/Untitled_Folder/")
-#     print('pycocoeval 解压成功')
+import py7zr
+with py7zr.SevenZipFile("/Users/rl/Documents/PhD-student/Untitled_Folder/pycocoeval-494882733.7z", mode='r', password='vz3wyu7CTV3r6YvySgfwoiQRd867372e') as z:
+    z.extractall("/Users/rl/Documents/PhD-student/Untitled_Folder/")
+    print('pycocoeval 解压成功')
